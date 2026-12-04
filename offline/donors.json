@@ -1,0 +1,5 @@
+{
+  "4090": {"repo":"newdarwindev/4090-interface-presentation","sha":"81123a30b8fbfe50c4b7ce5da64a3afc14d5f6f4","mode":"design reference","interfaces":["equalizer","sofia","operator-replay"],"runtimeAdapter":false},
+  "meetings": {"repo":"newdarwindev/meeting-lab-demo","sha":"aa9022b2a49270ed516e4783a08574fc285998a0","mode":"synthetic teach-back reference","path":"marketing-fixture/storyboard.json","runtimeAdapter":false},
+  "runspindle": {"repo":"newdarwindev/runspindle","sha":"6445796a35941c7645529a5acbe84b2785ed1d39","mode":"composition reference","path":"fixtures/v1/manifest.json","runtimeAdapter":false}
+}
