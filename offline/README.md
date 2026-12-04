@@ -2,7 +2,7 @@
 From a fresh checkout with Node.js 20+ (no packages, network services or accounts):
 
 ```sh
-node --test
+node --test test/desk.test.mjs offline/contract.test.mjs
 node offline/demo.mjs fresh > /tmp/rumeet-fresh.json
 node offline/demo.mjs stale > /tmp/rumeet-stale.json
 node offline/demo.mjs replay /tmp/rumeet-fresh.json
